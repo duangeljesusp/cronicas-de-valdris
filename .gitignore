@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.valdris-server-data.json
+.valdris-server-data.json.tmp
+.playwright-cli/
+dev-dist/

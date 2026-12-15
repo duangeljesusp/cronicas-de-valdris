@@ -1,0 +1,6 @@
+{
+  "name": "Aetherion: Crónicas de Valdris",
+  "description": "MMORPG 3D de fantasía medieval oscura con cámara isométrica, combate por objetivos, clases, inventario, NPCs, misiones y soporte móvil PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
